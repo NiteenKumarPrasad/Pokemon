@@ -1,0 +1,160 @@
+@import url("https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100;
+}
+
+main {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: black;
+  height: 100vh;
+  width: 100vw;
+  background-color: #f8f8f8;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 94vh;
+  width: 97vw;
+  border-radius: 18px;
+  background-color: rgba(0, 0, 0,);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+}
+
+.left {
+  height: 94vh;
+  width: 58.5vw;
+  background-color: #fbc70c;
+}
+
+.nleft {
+  height: 7vh;
+  width: 10vw;
+  margin-top: 4vh;
+  margin-left: 2.5vw;
+}
+
+.nleft img {
+  height: 80%;
+  width: 80%;
+}
+
+.content {
+  height: 40vh;
+  width: 30vw;
+  margin: 12vh 4vw;
+}
+
+.content h4 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.4vw;
+  word-spacing: 0.4vw;
+}
+
+.content h1 {
+  font-family: "Google Sans Flex", sans-serif;
+  font-size: 14.5vh;
+  font-weight: 700;
+  letter-spacing: 0.5vw;
+}
+
+.content p {
+  font-family: "Lato", sans-serif;
+  color: rgb(34, 46, 37);
+  font-size: 2.2vh;
+  font-weight: 400;
+  line-height: 1.8vw;
+  word-spacing: 0.2vw;
+}
+
+.date {
+  display: flex;
+  align-items: center;
+  gap: 1.2vw;
+  margin-top: 4vh;
+}
+
+.date div {
+  display: inline-block;
+  height: 0.2vh;
+  width: 2.3vw;
+  background-color: black;
+}
+
+.date span {
+  font-family: "Open Sans", sans-serif;
+  font-size: 2.5vh;
+  font-weight: 700;
+}
+
+.date span span {
+  font-family: "Open Sans", sans-serif;
+  font-size: 2.5vh;
+  font-weight: 400;
+}
+
+.pokeball img {
+  margin-top: 4vh;
+  height: 35vh;
+  width: 35vw;
+  opacity: 0.1;
+  transform: translate(-22%, -23.5%);
+}
+
+.right {
+  height: 94vh;
+  width: 38.5vw;
+  background-color: #fbe7b4;
+}
+
+.nright {
+  height: 7vh;
+  width: 3vw;
+  margin: 4vh 32.5vw;
+}
+
+.circles {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  height: 20vh;
+  width: 2vw;
+  margin-top: 30vh;
+  padding-left: 3.5vw;
+}
+
+#c1 {
+  height: 1.7vh;
+  aspect-ratio: 1/1;
+  border-radius: 50%;
+  background-color: black;
+}
+
+.circles div {
+  height: 1.4vh;
+  aspect-ratio: 1/1;
+  border-radius: 50%;
+  background-color: #fbc70c;
+}
+
+.pikachu {
+  position: absolute;
+  height: 70vh;
+  margin-left: 30vw;
+}
